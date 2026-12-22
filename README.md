@@ -10,7 +10,7 @@
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4.3-06b6d4?logo=tailwindcss)](https://tailwindcss.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-[Website](https://ventanodes.com) · [Client Panel](https://panel.ventanodes.com) · [Billing](https://billing.ventanodes.com) · [Discord](https://discord.gg/Venta)
+[Website](https://ventanodes-two.vercel.app/)) · [Client Panel](https://panel.ventanodes.com) · [Billing](https://billing.ventanodes.com) · [Discord](https://discord.gg/Venta)
 
 </div>
 
