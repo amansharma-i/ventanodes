@@ -59,8 +59,8 @@
 ### Installation
 
 ```bash
-git clone https://github.com/ventanodes/ventanodes-landing.git
-cd ventanodes-landing
+git clone https://github.com/ventanodes/ventanodes.git
+cd ventanodes
 npm install
 ```
 
